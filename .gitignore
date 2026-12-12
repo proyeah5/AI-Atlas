@@ -1,4 +1,5 @@
-﻿# Python
+
+# Python
 .venv/
 venv/
 __pycache__/
@@ -19,3 +20,6 @@ dist/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Local database files
+data/*.db

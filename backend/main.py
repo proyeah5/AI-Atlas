@@ -1,5 +1,6 @@
  
 from fastapi import FastAPI
+from backend.app.api.countries import router as countries_router
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
@@ -23,6 +24,11 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+app.include_router(
+    countries_router,
+    prefix="/api",
+    tags=["Countries"]
+)
 
 class MessageRequest(BaseModel):
     message: str

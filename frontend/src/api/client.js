@@ -32,6 +32,17 @@ export const api = {
     return request('/info')
   },
 
+  getCountries() {
+  return request('/countries')
+},
+
+createCountry(country) {
+  return request('/countries', {
+    method: 'POST',
+    body: JSON.stringify(country),
+  })
+},
+
   sendMessage(message) {
     return request('/message', {
       method: 'POST',
